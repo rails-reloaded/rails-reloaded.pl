@@ -37,7 +37,7 @@
 </section>
 
 <nav class="container pager" aria-label="Platform pages">
-  {{ if ge $index 1 }}{{ with index $products (sub $index 1) }}<a class="pager__link" href="{{ .RelPermalink }}"><span class="label">← Previous</span>{{ .Title }}</a>{{ end }}{{ end }}
-  {{ if lt (add $index 1) (len $products) }}{{ with index $products (add $index 1) }}<a class="pager__link pager__link--next" href="{{ .RelPermalink }}"><span class="label">Next →</span>{{ .Title }}</a>{{ end }}{{ end }}
+  {{ if ge $index 1 }}{{ with index $products (sub $index 1) }}<a class="pager__link" href="{{ .RelPermalink }}#title"><span class="label">← Previous</span>{{ .Title }}</a>{{ end }}{{ end }}
+  {{ if lt (add $index 1) (len $products) }}{{ with index $products (add $index 1) }}<a class="pager__link pager__link--next" href="{{ .RelPermalink }}#title"><span class="label">Next →</span>{{ .Title }}</a>{{ end }}{{ end }}
 </nav>
 {{ end }}
