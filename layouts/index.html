@@ -1,64 +1,54 @@
 {{ define "main" }}
 {{ $products := partial "products.html" . }}
 {{ $godotLogo := resources.Get "img/godot-logo.svg" | minify | fingerprint }}
+{{ $heroSource := resources.Get "img/screens/hero-simulator.png" }}
+{{ $heroBg := $heroSource.Process "webp q82" | fingerprint }}
+{{ $platformSource := resources.Get "img/screens/platform-world.png" }}
+{{ $platformBg := $platformSource.Process "webp q82" | fingerprint }}
 {{ $sim := site.GetPage "/simulator" }}
 {{ $veh := site.GetPage "/vehicle-editor" }}
 {{ $sce := site.GetPage "/scenery-editor" }}
 {{ $spec := site.GetPage "/open-specification" }}
 {{ $core := site.GetPage "/core" }}
 
-<section class="hero grid-bg" id="start">
+<section class="hero grid-bg" id="start" style="--hero-bg: url('{{ $heroBg.RelPermalink }}')">
   <div class="container hero__inner">
     <div class="hero__copy">
-      <p class="label label--accent">Train Simulation Platform</p>
-      <h1 class="hero__title">Rails Reloaded</h1>
-      <p class="lead">A complete sim creation workflow. Model in Blender, build vehicles and worlds in the editors, drive them in the simulator — on one open platform built on Godot Engine.</p>
+      <p class="eyebrow"><span></span> Train simulation platform</p>
+      <h1 class="hero__title">Build the railway.<br><em>Then drive it.</em></h1>
+      <p class="lead">A complete sim creation workflow. Create 3D models, prepare assets, build vehicles and worlds, drive them in the simulator — on one open platform built on Godot Engine.</p>
       <div class="hero__actions">
-        <a class="button" href="#workflow">See the workflow <span aria-hidden="true">↓</span></a>
+        <a class="button" href="#workflow">Explore the workflow</a>
         <a class="button button--ghost" href="#platform">The platform</a>
       </div>
+      <div class="hero__meta" aria-label="Platform summary">
+        <span><strong>One</strong> shared format</span>
+        <span><strong>One</strong> open core</span>
+        <span><strong>Three</strong> creation tools</span>
+      </div>
     </div>
-    {{ partial "screenshot.html" (dict "name" "simulator" "title" $sim.Title "caption" $sim.Params.caption "loading" "eager" "class" "hero__screen") }}
+    <div class="hero__visual">
+      <span class="hero__orbit hero__orbit--vehicle">Vehicle ready</span>
+      <span class="hero__orbit hero__orbit--world">World streaming</span>
+      {{ partial "screenshot.html" (dict "name" "simulator" "title" $sim.Title "caption" $sim.Params.caption "loading" "eager" "class" "hero__screen") }}
+    </div>
   </div>
 </section>
 
 <section class="section" id="workflow">
   <div class="container">
-    <header class="section-head">
-      <p class="label label--accent">Workflow</p>
-      <h2>Complete sim creation workflow</h2>
+    <header class="section-head section-head--split">
+      <div>
+        <p class="eyebrow"><span></span> Workflow</p>
+        <h2>One continuous route<br>from model to motion.</h2>
+      </div>
       <p class="section-head__intro">Every step of making a train simulation has its tool, and every tool shares one format and one core. What leaves one step is what the next one opens.</p>
     </header>
 
-    <ol class="pipeline">
-      <li class="pipeline__step">
-        <span class="label">01 / Model</span>
-        <h3>Blender</h3>
-        <p>Vehicles and scenery objects are modelled and exported as glTF to the <a href="{{ $spec.RelPermalink }}">Open Specification</a>.</p>
-      </li>
-      <li class="pipeline__step">
-        <span class="label">02 / {{ $veh.Params.step }}</span>
-        <h3><a href="{{ $veh.RelPermalink }}">{{ $veh.Title }}</a></h3>
-        <p>{{ $veh.Params.tagline }}</p>
-      </li>
-      <li class="pipeline__step">
-        <span class="label">03 / {{ $sce.Params.step }}</span>
-        <h3><a href="{{ $sce.RelPermalink }}">{{ $sce.Title }}</a></h3>
-        <p>{{ $sce.Params.tagline }}</p>
-      </li>
-      <li class="pipeline__step pipeline__step--end">
-        <span class="label">04 / {{ $sim.Params.step }}</span>
-        <h3><a href="{{ $sim.RelPermalink }}">{{ $sim.Title }}</a></h3>
-        <p>{{ $sim.Params.tagline }}</p>
-      </li>
-    </ol>
-    <div class="pipeline__base">
-      <a class="pipeline__layer" href="{{ $spec.RelPermalink }}"><span class="label">Format</span><strong>{{ $spec.Title }}</strong><span>glTF models and vehicles</span></a>
-      <a class="pipeline__layer" href="{{ $core.RelPermalink }}"><span class="label">Platform</span><strong>{{ $core.Title }}</strong><span>C++ GDExtension for Godot Engine</span></a>
-    </div>
+    {{ partial "workflow-map.html" . }}
 
     <div class="stack">
-      <p class="label">Workflow stack</p>
+      <p class="label">Creation stack</p>
       <ul class="stack__list">
         <li class="stack__item"><strong>Blender</strong><span>Modelling and glTF export</span></li>
         <li class="stack__item"><strong>Godot Engine</strong><span>The simulator, the editors and the core</span></li>
@@ -67,11 +57,14 @@
   </div>
 </section>
 
-<section class="section section--alt" id="platform">
+<section class="section section--alt platform-bg" id="platform" style="--platform-bg: url('{{ $platformBg.RelPermalink }}')">
   <div class="container">
-    <header class="section-head">
-      <p class="label label--accent">Platform</p>
-      <h2>Five parts, one platform</h2>
+    <header class="section-head section-head--split">
+      <div>
+      <p class="eyebrow"><span></span> Platform</p>
+      <h2>Six parts, one platform</h2>
+      </div>
+      <p class="section-head__intro">Purpose-built tools above a shared, open foundation. Explore each part of the system.</p>
     </header>
     <div class="product-grid">
       {{ range $p := $products }}
@@ -79,7 +72,7 @@
         <span class="product-card__meta"><span class="label">{{ $p.Params.step }}</span>{{ if eq $p.Params.kind "Open" }}<span class="pill">Open source</span>{{ end }}</span>
         <h3>{{ $p.Title }}</h3>
         <p>{{ $p.Params.tagline }}</p>
-        <span class="product-card__more" aria-hidden="true">→</span>
+        <span class="product-card__more" aria-hidden="true">View product</span>
       </a>
       {{ end }}
     </div>
@@ -89,12 +82,12 @@
 <section class="section" id="open">
   <div class="container open">
     <div class="open__copy">
-      <p class="label label--accent">Open by design</p>
+      <p class="eyebrow"><span></span> Open by design</p>
       <h2>An open format and an open core</h2>
       <p>The specification the content is made to and the core every product runs on are public. Content made for Rails Reloaded is not locked into one tool, and the platform underneath can be read, built and extended.</p>
       <div class="hero__actions">
-        <a class="button" href="{{ site.Params.core_repo }}" target="_blank" rel="noopener noreferrer">Core on GitHub <span aria-hidden="true">↗</span></a>
-        <a class="button button--ghost" href="{{ site.Params.spec_repo }}" target="_blank" rel="noopener noreferrer">Specification on GitHub <span aria-hidden="true">↗</span></a>
+        <a class="button" href="{{ site.Params.core_repo }}" target="_blank" rel="noopener noreferrer">Core on GitHub</a>
+        <a class="button button--ghost" href="{{ site.Params.spec_repo }}" target="_blank" rel="noopener noreferrer">Specification on GitHub</a>
       </div>
     </div>
     <a class="engine" href="https://godotengine.org/" target="_blank" rel="noopener noreferrer" aria-label="Built on Godot Engine — opens godotengine.org">

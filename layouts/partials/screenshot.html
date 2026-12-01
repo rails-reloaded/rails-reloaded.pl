@@ -11,7 +11,12 @@
     {{ if not $src }}<span class="screen__tag">Mockup</span>{{ end }}
   </div>
   {{- if $src }}
-  {{ partial "responsive-image.html" (dict "src" $src "alt" .caption "class" "screen__image" "loading" (default "lazy" .loading) "sizes" (default "(min-width: 1100px) 60vw, 100vw" .sizes)) }}
+  {{- $image := resources.Get $src -}}
+  {{- $full := $image | fingerprint -}}
+  <button class="screen__zoom" type="button" data-lightbox-src="{{ $full.RelPermalink }}" data-lightbox-caption="{{ .caption }}" aria-label="Enlarge screenshot: {{ .caption }}">
+    {{ partial "responsive-image.html" (dict "src" $src "alt" .caption "class" "screen__image" "loading" (default "lazy" .loading) "sizes" (default "(min-width: 1100px) 60vw, 100vw" .sizes)) }}
+    <span class="screen__zoom-hint" aria-hidden="true">View full size</span>
+  </button>
   {{- else }}
   <div class="screen__body mock mock--{{ .name }}" role="img" aria-label="Screenshot mockup: {{ .caption }}">
     {{ partial (printf "mock/%s.html" .name) . }}

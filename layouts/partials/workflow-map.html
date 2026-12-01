@@ -1,0 +1,49 @@
+{{- $model := site.GetPage "/3d-model" -}}
+{{- $asset := site.GetPage "/asset-editor" -}}
+{{- $veh := site.GetPage "/vehicle-editor" -}}
+{{- $sce := site.GetPage "/scenery-editor" -}}
+{{- $sim := site.GetPage "/simulator" -}}
+{{- $current := .RelPermalink -}}
+<nav class="workflow-map" id="workflow-map" aria-label="Creation workflow">
+  <svg class="workflow-map__rail" viewBox="0 0 1200 430" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <path id="workflow-route" d="M-120 330 C20 330 70 282 150 278 C350 250 570 262 750 260 C930 258 1040 230 1120 190 C1190 155 1240 135 1320 125"/>
+    </defs>
+    <use href="#workflow-route" class="rail rail--ballast"/>
+    <use href="#workflow-route" class="rail rail--sleepers"/>
+    <use href="#workflow-route" class="rail rail--left" transform="translate(0 -7)"/>
+    <use href="#workflow-route" class="rail rail--right" transform="translate(0 7)"/>
+  </svg>
+  <a class="workflow-endpoint workflow-endpoint--source{{ if eq $current $model.RelPermalink }} is-current{{ end }}" href="{{ $model.RelPermalink }}#workflow-map"{{ if eq $current $model.RelPermalink }} aria-current="page"{{ end }}><small>Input</small><strong>3D Model</strong></a>
+  <span class="workflow-endpoint workflow-endpoint--output"><small>Output</small><strong>PLAY</strong></span>
+  <ol class="workflow-steps">
+    <li class="workflow-step workflow-step--one{{ if eq $current $asset.RelPermalink }} is-current{{ end }}">
+      <a class="workflow-step__station" href="{{ $asset.RelPermalink }}#workflow-map" aria-label="Open {{ $asset.Title }}"{{ if eq $current $asset.RelPermalink }} aria-current="page"{{ end }}><b>01</b></a>
+      <a class="workflow-card" href="{{ $asset.RelPermalink }}#workflow-map"{{ if eq $current $asset.RelPermalink }} aria-current="page"{{ end }}>
+        <h3>{{ $asset.Title }}</h3>
+        <p>{{ $asset.Params.tagline }}</p>
+      </a>
+    </li>
+    <li class="workflow-step workflow-step--two{{ if eq $current $veh.RelPermalink }} is-current{{ end }}">
+      <a class="workflow-step__station" href="{{ $veh.RelPermalink }}#workflow-map" aria-label="Open {{ $veh.Title }}"{{ if eq $current $veh.RelPermalink }} aria-current="page"{{ end }}><b>02</b></a>
+      <a class="workflow-card" href="{{ $veh.RelPermalink }}#workflow-map"{{ if eq $current $veh.RelPermalink }} aria-current="page"{{ end }}>
+        <h3>{{ $veh.Title }}</h3>
+        <p>{{ $veh.Params.tagline }}</p>
+      </a>
+    </li>
+    <li class="workflow-step workflow-step--three{{ if eq $current $sce.RelPermalink }} is-current{{ end }}">
+      <a class="workflow-step__station" href="{{ $sce.RelPermalink }}#workflow-map" aria-label="Open {{ $sce.Title }}"{{ if eq $current $sce.RelPermalink }} aria-current="page"{{ end }}><b>03</b></a>
+      <a class="workflow-card" href="{{ $sce.RelPermalink }}#workflow-map"{{ if eq $current $sce.RelPermalink }} aria-current="page"{{ end }}>
+        <h3>{{ $sce.Title }}</h3>
+        <p>{{ $sce.Params.tagline }}</p>
+      </a>
+    </li>
+    <li class="workflow-step workflow-step--four{{ if eq $current $sim.RelPermalink }} is-current{{ end }}">
+      <a class="workflow-step__station" href="{{ $sim.RelPermalink }}#workflow-map" aria-label="Open {{ $sim.Title }}"{{ if eq $current $sim.RelPermalink }} aria-current="page"{{ end }}><b>04</b></a>
+      <a class="workflow-card workflow-card--destination" href="{{ $sim.RelPermalink }}#workflow-map"{{ if eq $current $sim.RelPermalink }} aria-current="page"{{ end }}>
+        <h3>{{ $sim.Title }}</h3>
+        <p>{{ $sim.Params.tagline }}</p>
+      </a>
+    </li>
+  </ol>
+</nav>

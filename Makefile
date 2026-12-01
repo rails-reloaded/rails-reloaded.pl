@@ -6,7 +6,7 @@ HUGO_CACHE_DIR ?= $(CURDIR)/.cache/hugo
 .PHONY: runserver build clean
 
 runserver:
-	hugo server -D --bind $(BIND) --port $(PORT) --baseURL $(HUGO_BASE_URL) --cacheDir $(HUGO_CACHE_DIR)
+	hugo server -D --disableFastRender --noHTTPCache --bind $(BIND) --port $(PORT) --baseURL $(HUGO_BASE_URL) --cacheDir $(HUGO_CACHE_DIR)
 
 build:
 	hugo --minify --cleanDestinationDir --cacheDir $(HUGO_CACHE_DIR)

@@ -1,7 +1,10 @@
 {{ define "main" }}
 {{ $products := partial "products.html" . }}
-{{ $index := 0 }}
+{{ $index := -1 }}
 {{ range $i, $p := $products }}{{ if eq $p.RelPermalink $.RelPermalink }}{{ $index = $i }}{{ end }}{{ end }}
+<section class="workflow-nav-section">
+  <div class="container">{{ partial "workflow-map.html" . }}</div>
+</section>
 <section class="page-hero grid-bg">
   <div class="container page-hero__inner">
     <div class="page-hero__copy">
