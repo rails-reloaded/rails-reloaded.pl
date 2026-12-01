@@ -30,6 +30,10 @@ description = "Simulators built on the Rails Reloaded platform. The first is MaS
   text = "Every simulator brings its vehicle physics as a plugin. MaSzyna Reloaded runs MaSzyna's own physics model, developed and proven over many years."
   home = true
 [[highlights]]
+  title = "Hardware Consoles"
+  text = "Not only the keyboard: trains are driven with gamepads and with dedicated driver's desks, built like the controls of a real cab."
+  home = true
+[[highlights]]
   title = "Environment Simulation"
   text = "The world keeps the weather and the season of its date: rain, snow and sleet fall, snow lies and melts, the ground wets and dries, puddles form and the wind gusts."
   home = true
