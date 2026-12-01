@@ -25,8 +25,8 @@
     {{ with .screenshot }}
     {{ $full := resources.Get . | fingerprint }}
     <figure class="sim-card__shot">
-      <button class="screen__zoom" type="button" data-lightbox-src="{{ $full.RelPermalink }}" data-lightbox-caption="{{ $sim.name }}: {{ $sim.caption }}" aria-label="Enlarge screenshot: {{ $sim.caption }}">
-        {{ partial "responsive-image.html" (dict "src" . "alt" (printf "%s: %s" $sim.name $sim.caption) "class" "sim-card__image" "sizes" "(min-width: 1040px) 420px, 100vw" "widths" (slice 480 840 1280)) }}
+      <button class="screen__zoom" type="button" data-lightbox-src="{{ $full.RelPermalink }}" data-lightbox-caption="{{ $sim.caption }}" aria-label="Enlarge screenshot: {{ $sim.caption }}">
+        {{ partial "responsive-image.html" (dict "src" . "alt" $sim.caption "class" "sim-card__image" "sizes" "(min-width: 1040px) 420px, 100vw" "widths" (slice 480 840 1280)) }}
         <span class="screen__zoom-hint" aria-hidden="true">View full size</span>
       </button>
       <figcaption>{{ $sim.caption }}</figcaption>

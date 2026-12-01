@@ -18,7 +18,7 @@ description = "Simulators built on the Rails Reloaded platform. The first is MaS
   website = "https://maszyna-reloaded.pl/"
   download = "https://maszyna-reloaded.pl/pobierz/"
   screenshot = "img/simulators/maszyna-reloaded-screen.jpg"
-  caption = "EU07 at Zakopane station"
+  caption = "Screen from MaSzyna Reloaded"
   text = """MaSzyna Reloaded is an open-source railway simulator built on Godot Engine and the Rails \
 Reloaded core. It is a fork of [MaSzyna](https://eu07.pl/), the Polish railway vehicle simulator: \
 it keeps MaSzyna's proven vehicle physics and brings modern rendering and open tools. It runs on \
