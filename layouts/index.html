@@ -67,6 +67,15 @@
         <p>{{ .text }}</p>
       </article>
       {{ end }}
+      {{ range $s := $p.Params.simulators | default slice }}
+      {{ range where ($s.highlights | default slice) "home" true }}
+      <article class="feature">
+        <a class="label highlight__source" href="{{ $p.RelPermalink }}">{{ $s.name }}</a>
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </article>
+      {{ end }}
+      {{ end }}
       {{ end }}
     </div>
   </div>

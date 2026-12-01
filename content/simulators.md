@@ -18,10 +18,6 @@ description = "Simulators built on the Rails Reloaded platform. The first is MaS
   text = "Terrain textures are streamed region by region: full detail is kept only within the draw distance and released a while after a region is left."
   home = true
 [[highlights]]
-  title = "Global Illumination"
-  text = "Real-time global illumination (SDFGI) takes the sky's ambient light and reflections, and auto exposure meters the picture like a camera, so a cab and the world outside its windows are lit right at once."
-  home = true
-[[highlights]]
   title = "Vehicle Physics"
   text = "Every simulator brings its vehicle physics as a plugin. MaSzyna Reloaded runs MaSzyna's own physics model, developed and proven over many years."
   home = true
@@ -54,8 +50,9 @@ the data of the base MaSzyna."""
     title = "Multi-monitor"
     text = "The game plays on the screen of your choice and fills whichever screen it is moved to."
   [[simulators.highlights]]
-    title = "PBR"
-    text = "Physically based materials: vehicles and sceneries react to light as real surfaces do."
+    title = "PBR and Global Illumination"
+    text = "Physically based materials lit by real-time global illumination (SDFGI), with auto exposure, so a cab and the world outside its windows are lit right at once."
+    home = true
   [[simulators.highlights]]
     title = "Weather system"
     text = "Changing weather conditions with rain, storms and thunder, heard and seen from the cab."
