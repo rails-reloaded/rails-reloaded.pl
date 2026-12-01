@@ -24,6 +24,15 @@ caption = "A glTF model and its platform metadata"
 [[highlights]]
   title = "Spatial metadata"
   text = "Add the semantic and spatial metadata the editors and simulator read from the asset."
+[[highlights]]
+  title = "Export for many simulators"
+  text = "One asset is exported to every simulator built on the platform, each in the format it reads."
+[[highlights]]
+  title = "Build DLCs"
+  text = "Finished assets are built into DLC packs, ready to ship to players."
+[[highlights]]
+  title = "Multiplatform"
+  text = "The editor runs on 64-bit Windows and Linux."
 +++
 
 The Asset Editor is the first platform tool in the creation route. It takes the model exported by a

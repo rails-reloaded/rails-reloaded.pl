@@ -32,8 +32,14 @@ caption = "Physics components, viewport and inspector"
   title = "Workspaces"
   text = "Vehicles are kept in workspaces, each with its own state, switched in the vehicles list."
 [[highlights]]
-  title = "Save, export, multiplatform"
-  text = "The vehicle is saved back to its folder and exported to the simulator. The editor runs on 64-bit Linux and Windows."
+  title = "Export for many simulators"
+  text = "One vehicle is exported to every simulator built on the platform, each in the format it reads — for MaSzyna Reloaded as MaSzyna's own vehicle files and E3D models."
+[[highlights]]
+  title = "Build DLCs"
+  text = "Finished vehicles are built into DLC packs, ready to ship to players."
+[[highlights]]
+  title = "Multiplatform"
+  text = "The editor runs on 64-bit Windows and Linux."
 +++
 
 The Vehicle Editor works on a vehicle's folder: its physics definition, its model and its textures.
