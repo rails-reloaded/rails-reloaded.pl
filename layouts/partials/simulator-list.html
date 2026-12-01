@@ -3,7 +3,8 @@
   {{ range $sim := . }}
   {{ $icon := false }}
   {{ range slice "svg" "png" "jpg" "webp" }}{{ if not $icon }}{{ $icon = resources.Get (printf "img/simulators/%s.%s" $sim.slug .) }}{{ end }}{{ end }}
-  <article class="sim-card">
+  <article class="sim-card{{ if $sim.screenshot }} sim-card--shot{{ end }}">
+    <div class="sim-card__body">
     <header class="sim-card__head">
       {{ with $icon }}{{ $f := . | fingerprint }}<img class="sim-card__icon" src="{{ $f.RelPermalink }}" width="64" height="64" alt="">{{ end }}
       <div>
@@ -20,6 +21,17 @@
       {{ with .download }}<a class="button" href="{{ . }}" target="_blank" rel="noopener noreferrer">Download <span aria-hidden="true">↗</span></a>{{ end }}
       {{ with .website }}<a class="button button--ghost" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ replaceRE "^https?://([^/]+)/?.*$" "$1" . }} <span aria-hidden="true">↗</span></a>{{ end }}
     </div>
+    </div>
+    {{ with .screenshot }}
+    {{ $full := resources.Get . | fingerprint }}
+    <figure class="sim-card__shot">
+      <button class="screen__zoom" type="button" data-lightbox-src="{{ $full.RelPermalink }}" data-lightbox-caption="{{ $sim.name }}: {{ $sim.caption }}" aria-label="Enlarge screenshot: {{ $sim.caption }}">
+        {{ partial "responsive-image.html" (dict "src" . "alt" (printf "%s: %s" $sim.name $sim.caption) "class" "sim-card__image" "sizes" "(min-width: 1040px) 420px, 100vw" "widths" (slice 480 840 1280)) }}
+        <span class="screen__zoom-hint" aria-hidden="true">View full size</span>
+      </button>
+      <figcaption>{{ $sim.caption }}</figcaption>
+    </figure>
+    {{ end }}
   </article>
   {{ end }}
 </div>

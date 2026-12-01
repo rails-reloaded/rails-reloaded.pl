@@ -5,7 +5,7 @@
 <section class="workflow-nav-section">
   <div class="container">{{ partial "workflow-map.html" . }}</div>
 </section>
-<section class="page-hero grid-bg">
+<section class="page-hero grid-bg{{ if not .Params.screen }} page-hero--text{{ end }}">
   <div class="container page-hero__inner">
     <div class="page-hero__copy">
       <p class="label label--accent">{{ .Params.step }}{{ if eq .Params.kind "Open" }} <span class="pill">Open source</span>{{ end }}</p>
@@ -13,11 +13,11 @@
       <p class="lead">{{ .Params.tagline }}</p>
       {{ with .Params.repo }}<p><a class="button" href="{{ index site.Params . }}" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></p>{{ end }}
     </div>
-    {{ partial "screenshot.html" (dict "name" .Params.screen "title" .Title "caption" .Params.caption "loading" "eager") }}
+    {{ with .Params.screen }}{{ partial "screenshot.html" (dict "name" . "title" $.Title "caption" $.Params.caption "loading" "eager") }}{{ end }}
   </div>
 </section>
 
-<section class="section">
+<section class="section{{ if not .Params.screen }} section--after-text{{ end }}">
   <div class="container">
     {{ with .Params.simulators }}{{ partial "simulator-list.html" . }}{{ end }}
     {{ with .Params.features }}

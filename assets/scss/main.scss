@@ -1036,6 +1036,37 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
   p:last-child { margin-bottom: 0; }
   a { color: $accent; text-decoration: underline; text-underline-offset: 3px; }
 }
+.sim-card--shot {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+  align-items: start;
+  gap: 36px;
+}
+.sim-card__body {
+  display: grid;
+  gap: 22px;
+  min-width: 0;
+}
+.sim-card__shot {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid $line-strong;
+  border-radius: 14px;
+  background: $bg;
+  .screen__zoom { width: 100%; }
+  figcaption {
+    padding: 9px 14px;
+    color: $muted;
+    border-top: 1px solid $line;
+    font-size: .82rem;
+  }
+}
+.sim-card__image { width: 100%; height: auto; }
+.page-hero--text .page-hero__inner {
+  grid-template-columns: 1fr;
+  padding-bottom: 56px;
+}
+.section--after-text { padding-top: 56px; }
 .sim-card__actions {
   display: flex;
   flex-wrap: wrap;
@@ -1077,6 +1108,7 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
 
 // Responsive
 @media (max-width: $bp-lg) {
+  .sim-card--shot { grid-template-columns: 1fr; gap: 24px; }
   .nav-toggle { display: inline-flex; }
   .main-nav {
     position: absolute;
@@ -1127,6 +1159,7 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
 
 @media (max-width: $bp-md) {
   .sim-card { padding: 26px 22px 28px; }
+  .sim-card--shot { grid-template-columns: 1fr; gap: 24px; }
   .container { padding: 0 16px; }
   .main-nav { left: -16px; right: -16px; padding: 8px 16px 16px; }
   .brand__tag { display: none; }

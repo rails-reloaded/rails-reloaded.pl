@@ -36,7 +36,7 @@ the file exists, and a mockup from `layouts/partials/mock/<name>.html` otherwise
 
 | File | Where |
 |---|---|
-| `simulators` | home hero, Simulators page |
+| `hero` | home hero |
 | `vehicle-editor` | Vehicle Editor page |
 | `scenery-editor` | Scenery Editor page |
 | `open-specification` | Open Specification page |
@@ -48,7 +48,8 @@ Drop a file in with that name and rebuild; no template changes. Set `social_imag
 ## Simulators
 
 `content/simulators.md` lists the simulators built on the platform (`[[simulators]]`: name, slug,
-status, platforms, links, text). A simulator's icon is `assets/img/simulators/<slug>.{svg,png,jpg,webp}`.
+status, platforms, links, text, `screenshot` and its `caption`). A simulator's icon is
+`assets/img/simulators/<slug>.{svg,png,jpg,webp}`.
 
 Third-party material is listed in `THIRD_PARTY_NOTICES.md`.
 
