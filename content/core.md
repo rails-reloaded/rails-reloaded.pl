@@ -13,7 +13,6 @@ repo = "core_repo"
 [[highlights]]
   title = "Weather Simulation"
   text = "The simulation keeps the weather and the season of its date: clear, cloudy, rain or snow. Rain, snow and sleet fall, snow lies and melts, the ground wets and dries, puddles form and the wind gusts."
-  home = true
 [[highlights]]
   title = "Scenery Streaming"
   text = "Sceneries load around the camera up to the draw distance. Streaming is planned on the main thread and loaded by a worker, so the simulation does not stall."

@@ -11,19 +11,23 @@ description = "Simulators built on the Rails Reloaded platform. The first is MaS
 
 [[highlights]]
   title = "Big World"
-  text = "Whole railway regions as one world. The world is split into 1 km sectors and only those around the camera are loaded, with the terrain streamed in step, so memory does not grow with the size of the world."
+  text = "Whole railway regions as one world. The world is split into 1 km sectors and only those around the camera are loaded, with the terrain and its textures streamed in step, so memory does not grow with the size of the world."
   home = true
 [[highlights]]
-  title = "Texture Streaming"
-  text = "Terrain textures are streamed region by region: full detail is kept only within the draw distance and released a while after a region is left."
+  title = "Modern Graphics"
+  text = "Physically based materials, real-time global illumination (SDFGI) and auto exposure that meters the picture like a camera, so a cab and the world outside its windows are lit right at once."
   home = true
 [[highlights]]
-  title = "Vehicle Physics"
+  title = "Multiplayer"
+  text = "Drivers share one world and run their trains on it together."
+  home = true
+[[highlights]]
+  title = "Realistic Physics"
   text = "Every simulator brings its vehicle physics as a plugin. MaSzyna Reloaded runs MaSzyna's own physics model, developed and proven over many years."
   home = true
 [[highlights]]
-  title = "Multiplatform"
-  text = "Released for 64-bit Windows and Linux. The Linux builds target glibc 2.34, so they start on Ubuntu 22.04, Debian 12 and Mint as well as on current distributions."
+  title = "Environment Simulation"
+  text = "The world keeps the weather and the season of its date: rain, snow and sleet fall, snow lies and melts, the ground wets and dries, puddles form and the wind gusts."
   home = true
 
 [[simulators]]
@@ -52,7 +56,6 @@ the data of the base MaSzyna."""
   [[simulators.highlights]]
     title = "PBR and Global Illumination"
     text = "Physically based materials lit by real-time global illumination (SDFGI), with auto exposure, so a cab and the world outside its windows are lit right at once."
-    home = true
   [[simulators.highlights]]
     title = "Weather system"
     text = "Changing weather conditions with rain, storms and thunder, heard and seen from the cab."
