@@ -7,6 +7,7 @@ layout = "product"
 weight = 4
 step = "Drive"
 tagline = "Drive the worlds you build."
+keywords = ["Big World", "Texture Streaming", "Global Illumination", "Vehicle Physics", "Multiplatform"]
 description = "Simulators built on the Rails Reloaded platform. The first is MaSzyna Reloaded, an open-source railway simulator on Godot Engine."
 
 [[simulators]]

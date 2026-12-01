@@ -6,6 +6,7 @@ layout = "product"
 weight = 1
 step = "Asset"
 tagline = "Turn a glTF model into a platform-ready railway asset."
+keywords = ["WYSIWYG", "glTF", "Materials", "Replaceable Textures", "Light Layers", "Spatial Metadata"]
 description = "The Rails Reloaded Asset Editor prepares glTF models for the platform with the materials, replaceable textures, light layers and spatial metadata described by the Open Specification."
 screen = "asset-editor"
 caption = "A glTF model and its platform metadata"

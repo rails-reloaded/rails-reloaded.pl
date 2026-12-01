@@ -977,6 +977,32 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
   .n { color: #b49cf2; }
 }
 
+// Keywords
+.keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  li {
+    padding: 5px 11px;
+    color: #cfd8e0;
+    background: rgba(85, 214, 255, .06);
+    border: 1px solid rgba(85, 214, 255, .22);
+    border-radius: 999px;
+    font-family: $font-mono;
+    font-size: .72rem;
+    letter-spacing: .04em;
+    white-space: nowrap;
+  }
+}
+.product-card .keywords {
+  gap: 6px;
+  margin-top: 18px;
+  li { padding: 3px 9px; font-size: .66rem; }
+}
+
 // Simulator list
 .sim-list {
   display: grid;

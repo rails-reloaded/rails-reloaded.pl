@@ -67,6 +67,7 @@
         <span class="product-card__meta"><span class="label">{{ $p.Params.step }}</span>{{ if eq $p.Params.kind "Open" }}<span class="pill">Open source</span>{{ end }}</span>
         <h3>{{ $p.Title }}</h3>
         <p>{{ $p.Params.tagline }}</p>
+        {{ partial "keywords.html" $p.Keywords }}
         <span class="product-card__more" aria-hidden="true">View product</span>
       </a>
       {{ end }}

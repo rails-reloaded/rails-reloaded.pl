@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · Rails Reloaded{{ end }}</title>
   <meta name="description" content="{{ default site.Params.description .Description }}">
+  {{ with .Keywords }}<meta name="keywords" content="{{ delimit . ", " }}">{{ end }}
   <meta name="theme-color" content="#090b10">
   {{ partial "social-meta.html" . }}
   {{ $favicon := resources.Get "img/favicon.svg" | minify | fingerprint }}

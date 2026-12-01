@@ -6,6 +6,7 @@ layout = "product"
 weight = 0
 step = "Model"
 tagline = "Create vehicles and scenery objects, then export them as glTF."
+keywords = ["glTF", "Blender", "Open Specification"]
 description = "3D modelling is the first step of the Rails Reloaded workflow: vehicles and scenery objects are created in Blender or another glTF-capable tool and exported to the Open Specification."
 screen = "3d-model"
 caption = "A railway vehicle prepared as a glTF model"

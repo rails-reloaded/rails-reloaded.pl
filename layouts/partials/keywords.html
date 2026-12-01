@@ -1,0 +1,8 @@
+{{- /* A page's keywords (front matter `keywords`) as tags. */ -}}
+{{- with . }}
+<ul class="keywords" aria-label="Key features">
+  {{- range . }}
+  <li>{{ . }}</li>
+  {{- end }}
+</ul>
+{{- end }}

@@ -6,6 +6,7 @@ layout = "product"
 weight = 3
 step = "World"
 tagline = "Whole railway regions, built from open geodata."
+keywords = ["WYSIWYG", "Big World", "OpenStreetMap", "Terrain", "Signals & Catenary", "Bridges & Tunnels"]
 description = "The Rails Reloaded Scenery Editor builds worlds from OpenStreetMap and open geodata: tracks, roads, signals, catenary, bridges and tunnels on real terrain, written as 1 km sectors."
 screen = "scenery-editor"
 caption = "Sectors, tracks and layers of a world"

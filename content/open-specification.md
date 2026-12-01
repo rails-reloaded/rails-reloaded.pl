@@ -6,6 +6,7 @@ layout = "product"
 weight = 5
 step = "Format"
 tagline = "One open format for models and vehicles."
+keywords = ["Open Format", "glTF", "OSM Tags", "Light Layers", "Vehicle Format"]
 description = "The Rails Reloaded Open Specification describes models and vehicles as glTF with OSM tags, materials, replaceable textures, light layers and spatial metadata."
 screen = "open-specification"
 caption = "A glTF model with its metadata"

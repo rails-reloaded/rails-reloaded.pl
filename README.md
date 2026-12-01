@@ -21,7 +21,7 @@ make build
 ## Content
 
 - `content/<product>.md` — one page per product. The front matter (`title`, `short`, `kind`, `step`,
-  `weight`, `tagline`, `screen`, `caption`, `features`) feeds the page, the menu, the footer and the
+  `weight`, `tagline`, `keywords`, `screen`, `caption`, `features`) feeds the page, the menu, the footer and the
   cards on the home page; `weight` sets their order.
 - `layouts/index.html` — the home page: hero, workflow, platform, open by design.
 - `layouts/_default/product.html` — the one template of every product page.

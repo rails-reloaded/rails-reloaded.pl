@@ -6,6 +6,7 @@ layout = "product"
 weight = 6
 step = "Platform"
 tagline = "What every railway simulation needs, as an open-source core."
+keywords = ["Weather Simulation", "Scenery Streaming", "Vehicle Servers", "Lua Scripting", "Plugins", "GDExtension", "Multiplatform"]
 description = "The Rails Reloaded core is an open-source C++ GDExtension for Godot Engine: vehicles, cabs, tracks, traction, signalling, sceneries, scenarios and Lua scripts, extended by plugins."
 screen = "core"
 caption = "Modules of the core"
