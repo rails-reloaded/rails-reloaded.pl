@@ -309,24 +309,6 @@ h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -.035em; line-height: 
   span + span::before { content: ""; width: 3px; height: 3px; margin-right: 10px; border-radius: 50%; background: $accent; }
   strong { color: $text; font-family: $font-mono; font-weight: 500; }
 }
-.hero__visual { position: relative; min-width: 0; perspective: 1200px; }
-.hero__screen { transform: rotateY(-2deg) rotateX(1deg); }
-.hero__orbit {
-  position: absolute;
-  z-index: 4;
-  padding: 9px 14px 9px 30px;
-  color: #dce5eb;
-  background: rgba(17, 21, 29, .9);
-  border: 1px solid rgba(255,255,255,.14);
-  border-radius: 999px;
-  box-shadow: 0 14px 40px rgba(0,0,0,.4);
-  backdrop-filter: blur(12px);
-  font-family: $font-mono;
-  font-size: .72rem;
-  &::before { content: ""; position: absolute; left: 13px; top: 50%; width: 7px; height: 7px; margin-top: -3px; border-radius: 50%; background: $status; box-shadow: 0 0 12px $status; }
-}
-.hero__orbit--vehicle { top: -18px; right: 7%; }
-.hero__orbit--world { left: -28px; bottom: 42px; }
 
 // Sections
 .section { padding: 128px 0; }
@@ -1172,7 +1154,6 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
   .hero__title { font-size: clamp(3rem, 15vw, 4.7rem); }
   .hero__meta { display: grid; gap: 7px; }
   .hero__meta span + span::before { display: none; }
-  .hero__orbit { display: none; }
   .engine { gap: 16px; img { max-width: 200px; } }
   .workflow-map { padding: 78px 14px 74px; border-radius: 24px; }
   .workflow-steps { grid-template-columns: 1fr; gap: 48px; }

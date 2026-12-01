@@ -36,7 +36,6 @@ the file exists, and a mockup from `layouts/partials/mock/<name>.html` otherwise
 
 | File | Where |
 |---|---|
-| `hero` | home hero |
 | `vehicle-editor` | Vehicle Editor page |
 | `scenery-editor` | Scenery Editor page |
 | `open-specification` | Open Specification page |
