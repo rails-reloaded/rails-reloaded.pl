@@ -1,0 +1,2 @@
+{{- /* The one list of products: the content pages with a product kind, by weight. */ -}}
+{{- return (where site.RegularPages "Params.kind" "in" (slice "Product" "Open")).ByWeight -}}

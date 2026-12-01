@@ -1,0 +1,30 @@
++++
+title = "Scenery Editor"
+short = "Scenery Editor"
+kind = "Product"
+layout = "product"
+weight = 3
+step = "World"
+tagline = "Whole railway regions, built from open geodata."
+description = "The Rails Reloaded Scenery Editor builds worlds from OpenStreetMap and open geodata: tracks, roads, signals, catenary, bridges and tunnels on real terrain, written as 1 km sectors."
+screen = "scenery-editor"
+caption = "Sectors, tracks and layers of a world"
+[[features]]
+  title = "Open geodata"
+  text = "Tracks, roads, signals and buildings come from OpenStreetMap and public geodata, elevation from terrain models."
+[[features]]
+  title = "Infrastructure"
+  text = "Track with switches, roads, signals, catenary, bridges, tunnels, turntables and waters are laid on the terrain."
+[[features]]
+  title = "Sectors"
+  text = "A world is written as 1 km sectors, each a component with its tracks, roads and catenary going in and out."
+[[features]]
+  title = "Packed for the game"
+  text = "Sectors and shared assets are packed into the packs the simulator mounts."
++++
+
+The Scenery Editor turns map data into a world the simulator can stream. It reads the sources,
+solves the profiles of tracks and roads, builds the structures and writes the result sector by
+sector, with the terrain levelled under the infrastructure.
+
+A world in the editor can be walked through to find what needs fixing before it is packed.

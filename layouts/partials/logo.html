@@ -1,0 +1,5 @@
+{{- $logo := resources.Get "img/logo.svg" | minify | fingerprint -}}
+<a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="Rails Reloaded — home">
+  <img class="brand__logo" src="{{ $logo.RelPermalink }}" width="513" height="207" alt="">
+  <span class="brand__tag">Train Simulation Platform</span>
+</a>

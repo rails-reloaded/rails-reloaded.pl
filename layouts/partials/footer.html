@@ -1,0 +1,26 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      {{ partial "logo.html" . }}
+      <p>One workflow for building train simulations, from the first model to the first run.</p>
+    </div>
+    <nav class="footer-col" aria-label="Platform">
+      <h2 class="label">Platform</h2>
+      {{ range partial "products.html" . }}
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      {{ end }}
+    </nav>
+    <nav class="footer-col" aria-label="Community">
+      <h2 class="label">Open source</h2>
+      <a href="{{ site.Params.core_repo }}" target="_blank" rel="noopener noreferrer">Core on GitHub <span aria-hidden="true">↗</span></a>
+      <a href="{{ site.Params.spec_repo }}" target="_blank" rel="noopener noreferrer">Specification on GitHub <span aria-hidden="true">↗</span></a>
+      <a href="{{ site.Params.facebook }}" target="_blank" rel="noopener noreferrer">Facebook <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+  <div class="container">
+   <div class="footer-meta">
+    <p>© 2023–{{ now.Year }} Rails Reloaded</p>
+    <p>Godot Engine logo © Andrea Calabró, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>.</p>
+   </div>
+  </div>
+</footer>

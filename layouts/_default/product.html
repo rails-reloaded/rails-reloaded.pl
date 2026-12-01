@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{ $products := partial "products.html" . }}
+{{ $index := 0 }}
+{{ range $i, $p := $products }}{{ if eq $p.RelPermalink $.RelPermalink }}{{ $index = $i }}{{ end }}{{ end }}
+<section class="page-hero grid-bg">
+  <div class="container page-hero__inner">
+    <div class="page-hero__copy">
+      <p class="label label--accent">{{ .Params.step }}{{ if eq .Params.kind "Open" }} <span class="pill">Open source</span>{{ end }}</p>
+      <h1>{{ .Title }}</h1>
+      <p class="lead">{{ .Params.tagline }}</p>
+      {{ with .Params.repo }}<p><a class="button" href="{{ index site.Params . }}" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></p>{{ end }}
+    </div>
+    {{ partial "screenshot.html" (dict "name" .Params.screen "title" .Title "caption" .Params.caption "loading" "eager") }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="feature-grid">
+      {{ range $i, $f := .Params.features }}
+      <article class="feature">
+        <span class="label">{{ printf "%02d" (add $i 1) }}</span>
+        <h2>{{ $f.title }}</h2>
+        <p>{{ $f.text }}</p>
+      </article>
+      {{ end }}
+    </div>
+    <div class="prose">{{ .Content }}</div>
+  </div>
+</section>
+
+<nav class="container pager" aria-label="Platform pages">
+  {{ if ge $index 1 }}{{ with index $products (sub $index 1) }}<a class="pager__link" href="{{ .RelPermalink }}"><span class="label">← Previous</span>{{ .Title }}</a>{{ end }}{{ end }}
+  {{ if lt (add $index 1) (len $products) }}{{ with index $products (add $index 1) }}<a class="pager__link pager__link--next" href="{{ .RelPermalink }}"><span class="label">Next →</span>{{ .Title }}</a>{{ end }}{{ end }}
+</nav>
+{{ end }}

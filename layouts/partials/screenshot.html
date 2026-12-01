@@ -1,0 +1,21 @@
+{{- /* A product screenshot: assets/img/screens/<name>.{jpg,png,webp} when it exists, otherwise a mockup. */ -}}
+{{- $src := "" -}}
+{{- range slice "jpg" "png" "webp" -}}
+  {{- $path := printf "img/screens/%s.%s" $.name . -}}
+  {{- if and (not $src) (resources.Get $path) }}{{ $src = $path }}{{ end -}}
+{{- end -}}
+<figure class="screen{{ with .class }} {{ . }}{{ end }}">
+  <div class="screen__bar" aria-hidden="true">
+    <span class="screen__dots"><i></i><i></i><i></i></span>
+    <span class="screen__title">{{ .title }}</span>
+    {{ if not $src }}<span class="screen__tag">Mockup</span>{{ end }}
+  </div>
+  {{- if $src }}
+  {{ partial "responsive-image.html" (dict "src" $src "alt" .caption "class" "screen__image" "loading" (default "lazy" .loading) "sizes" (default "(min-width: 1100px) 60vw, 100vw" .sizes)) }}
+  {{- else }}
+  <div class="screen__body mock mock--{{ .name }}" role="img" aria-label="Screenshot mockup: {{ .caption }}">
+    {{ partial (printf "mock/%s.html" .name) . }}
+  </div>
+  {{- end }}
+  <figcaption class="screen__caption"><span>Screenshot</span> {{ .caption }}</figcaption>
+</figure>

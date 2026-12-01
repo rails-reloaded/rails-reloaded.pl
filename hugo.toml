@@ -1,0 +1,19 @@
+baseURL = "https://rails-reloaded.pl/"
+locale = "en_US"
+defaultContentLanguage = "en"
+title = "Rails Reloaded — Train Simulation Platform"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[params]
+  description = "Rails Reloaded is a train simulation platform: a simulator, a vehicle editor, a scenery editor, an open data specification and an open-source core, built on Godot Engine."
+  social_image = ""
+  facebook = "https://www.facebook.com/rails.reloaded"
+  github = "https://github.com/MaSzyna-Reloaded"
+  core_repo = "https://github.com/MaSzyna-Reloaded/libreloaded"
+  spec_repo = "https://github.com/MaSzyna-Reloaded/datapack-specs"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = false
