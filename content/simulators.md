@@ -11,7 +11,11 @@ description = "Simulators built on the Rails Reloaded platform. The first is MaS
 
 [[highlights]]
   title = "Big World"
-  text = "Whole railway regions as one world. The world is split into 1 km sectors and only those around the camera are loaded, with the terrain and its textures streamed in step, so memory does not grow with the size of the world."
+  text = "Whole railway regions as one world. The world is split into 1 km sectors and only those around the camera are loaded, so memory does not grow with the size of the world."
+  home = true
+[[highlights]]
+  title = "Models and Textures Streaming"
+  text = "Models and textures load as the camera comes near and are released after it leaves, with full detail kept only within the draw distance, so the simulation does not stall."
   home = true
 [[highlights]]
   title = "Modern Graphics"
