@@ -6,20 +6,22 @@ layout = "product"
 weight = 3
 step = "World"
 tagline = "Whole railway regions, built from open geodata."
-keywords = ["WYSIWYG", "Big World", "OpenStreetMap", "Terrain", "Signals & Catenary", "Bridges & Tunnels"]
 description = "The Rails Reloaded Scenery Editor builds worlds from OpenStreetMap and open geodata: tracks, roads, signals, catenary, bridges and tunnels on real terrain, written as 1 km sectors."
 screen = "scenery-editor"
 caption = "Sectors, tracks and layers of a world"
-[[features]]
-  title = "Open geodata"
+[[highlights]]
+  title = "WYSIWYG"
+  text = "The world is walked through in the editor, drawn as the simulator draws it, to find and fix what is wrong before it is packed."
+[[highlights]]
+  title = "Big World"
+  text = "A world is written as 1 km sectors, each a component with its tracks, roads and catenary going in and out, so whole regions are built one sector at a time."
+[[highlights]]
+  title = "OpenStreetMap and open geodata"
   text = "Tracks, roads, signals and buildings come from OpenStreetMap and public geodata, elevation from terrain models."
-[[features]]
+[[highlights]]
   title = "Infrastructure"
-  text = "Track with switches, roads, signals, catenary, bridges, tunnels, turntables and waters are laid on the terrain."
-[[features]]
-  title = "Sectors"
-  text = "A world is written as 1 km sectors, each a component with its tracks, roads and catenary going in and out."
-[[features]]
+  text = "Track with switches, roads, signals, catenary, bridges, tunnels, turntables and waters are laid on the terrain, levelled under them."
+[[highlights]]
   title = "Packed for the game"
   text = "Sectors and shared assets are packed into the packs the simulator mounts."
 +++

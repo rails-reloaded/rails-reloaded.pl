@@ -7,8 +7,28 @@ layout = "product"
 weight = 4
 step = "Drive"
 tagline = "Drive the worlds you build."
-keywords = ["Big World", "Texture Streaming", "Global Illumination", "Vehicle Physics", "Multiplatform"]
 description = "Simulators built on the Rails Reloaded platform. The first is MaSzyna Reloaded, an open-source railway simulator on Godot Engine."
+
+[[highlights]]
+  title = "Big World"
+  text = "Whole railway regions as one world. The world is split into 1 km sectors and only those around the camera are loaded, with the terrain streamed in step, so memory does not grow with the size of the world."
+  home = true
+[[highlights]]
+  title = "Texture Streaming"
+  text = "Terrain textures are streamed region by region: full detail is kept only within the draw distance and released a while after a region is left."
+  home = true
+[[highlights]]
+  title = "Global Illumination"
+  text = "Real-time global illumination (SDFGI) takes the sky's ambient light and reflections, and auto exposure meters the picture like a camera, so a cab and the world outside its windows are lit right at once."
+  home = true
+[[highlights]]
+  title = "Vehicle Physics"
+  text = "Every simulator brings its vehicle physics as a plugin. MaSzyna Reloaded runs MaSzyna's own physics model, developed and proven over many years."
+  home = true
+[[highlights]]
+  title = "Multiplatform"
+  text = "Released for 64-bit Windows and Linux. The Linux builds target glibc 2.34, so they start on Ubuntu 22.04, Debian 12 and Mint as well as on current distributions."
+  home = true
 
 [[simulators]]
   name = "MaSzyna Reloaded"

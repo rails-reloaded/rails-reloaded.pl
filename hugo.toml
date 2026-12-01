@@ -1,7 +1,7 @@
 baseURL = "https://rails-reloaded.pl/"
 locale = "en_US"
 defaultContentLanguage = "en"
-title = "Rails Reloaded — Train Simulation Platform"
+title = "Rails Reloaded - Train Simulation Platform"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "rss"]
 

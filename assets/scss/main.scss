@@ -368,7 +368,9 @@ h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -.035em; line-height: 
 }
 .workflow-nav-section {
   padding: 34px 0 42px;
+  margin-bottom: 56px;
   background: #0c0f15;
+  border-top: 1px solid $line;
   border-bottom: 1px solid $line;
 }
 .workflow-map__rail {
@@ -685,39 +687,19 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
   margin: 0;
   min-width: 0;
   overflow: hidden;
-  background: $surface;
-  border: 1px solid rgba(255,255,255,.14);
-  border-radius: 20px;
-  box-shadow: 0 40px 100px rgba(0, 0, 0, .58), 0 0 0 1px rgba(0,0,0,.5);
-}
-.screen__bar {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  height: 42px;
-  padding: 0 14px;
-  border-bottom: 1px solid $line;
-  background: rgba(23,28,37,.94);
-}
-.screen__dots {
-  display: flex;
-  gap: 6px;
-  i { width: 8px; height: 8px; border-radius: 50%; background: rgba(255, 255, 255, .14); }
-}
-.screen__title {
-  overflow: hidden;
-  color: $muted;
-  font-family: $font-mono;
-  font-size: .72rem;
-  white-space: nowrap;
-  text-overflow: ellipsis;
+  border-radius: 14px;
+  box-shadow: 0 40px 100px rgba(0, 0, 0, .58);
 }
 .screen__tag {
-  margin-left: auto;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
   padding: 1px 7px;
   color: $muted;
+  background: rgba(9, 11, 16, .8);
   border: 1px dashed $line-strong;
-  border-radius: 999px;
+  border-radius: 3px;
   font-family: $font-mono;
   font-size: .62rem;
   letter-spacing: .08em;
@@ -756,20 +738,6 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
   opacity: 0;
   transform: translateY(5px);
   transition: opacity .2s ease, transform .2s ease;
-}
-.screen__caption {
-  padding: 10px 14px;
-  color: $muted;
-  border-top: 1px solid $line;
-  font-size: .82rem;
-  span {
-    margin-right: 8px;
-    color: rgba(138, 148, 159, .7);
-    font-family: $font-mono;
-    font-size: .68rem;
-    letter-spacing: .08em;
-    text-transform: uppercase;
-  }
 }
 
 .has-lightbox { overflow: hidden; }
@@ -977,30 +945,19 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
   .n { color: #b49cf2; }
 }
 
-// Keywords
-.keywords {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 22px 0 0;
-  padding: 0;
-  list-style: none;
-  li {
-    padding: 5px 11px;
-    color: #cfd8e0;
-    background: rgba(85, 214, 255, .06);
-    border: 1px solid rgba(85, 214, 255, .22);
-    border-radius: 999px;
-    font-family: $font-mono;
-    font-size: .72rem;
-    letter-spacing: .04em;
-    white-space: nowrap;
-  }
+// Highlights
+.highlights-head { margin: 0 0 24px; }
+.sim-list + .highlights-head { margin-top: 8px; }
+.highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  .feature { padding: 30px 28px 32px; }
+  .feature h3 { margin: 18px 0 12px; font-size: 1.4rem; }
 }
-.product-card .keywords {
-  gap: 6px;
-  margin-top: 18px;
-  li { padding: 3px 9px; font-size: .66rem; }
+.highlight__source {
+  color: $accent;
+  &:hover { text-decoration: underline; }
 }
 
 // Simulator list
@@ -1116,6 +1073,7 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
 
 // Responsive
 @media (max-width: $bp-lg) {
+  .highlight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .sim-card--shot { grid-template-columns: 1fr; gap: 24px; }
   .nav-toggle { display: inline-flex; }
   .main-nav {
@@ -1166,6 +1124,7 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
 }
 
 @media (max-width: $bp-md) {
+  .highlight-grid { grid-template-columns: 1fr; }
   .sim-card { padding: 26px 22px 28px; }
   .sim-card--shot { grid-template-columns: 1fr; gap: 24px; }
   .container { padding: 0 16px; }

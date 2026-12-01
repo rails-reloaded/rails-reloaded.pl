@@ -52,6 +52,26 @@
   </div>
 </section>
 
+<section class="section" id="highlights">
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow"><span></span> Highlights</p>
+      <h2>What the platform does</h2>
+    </header>
+    <div class="highlight-grid">
+      {{ range $p := $products }}
+      {{ range where ($p.Params.highlights | default slice) "home" true }}
+      <article class="feature">
+        <a class="label highlight__source" href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>
+        <h3>{{ .title }}</h3>
+        <p>{{ .text }}</p>
+      </article>
+      {{ end }}
+      {{ end }}
+    </div>
+  </div>
+</section>
+
 <section class="section section--alt platform-bg" id="platform" style="--platform-bg: url('{{ $platformBg.RelPermalink }}')">
   <div class="container">
     <header class="section-head section-head--split">
@@ -67,7 +87,6 @@
         <span class="product-card__meta"><span class="label">{{ $p.Params.step }}</span>{{ if eq $p.Params.kind "Open" }}<span class="pill">Open source</span>{{ end }}</span>
         <h3>{{ $p.Title }}</h3>
         <p>{{ $p.Params.tagline }}</p>
-        {{ partial "keywords.html" $p.Keywords }}
         <span class="product-card__more" aria-hidden="true">View product</span>
       </a>
       {{ end }}

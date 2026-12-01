@@ -6,32 +6,32 @@ layout = "product"
 weight = 2
 step = "Vehicle"
 tagline = "Build a vehicle, then drive it on a test track."
-keywords = ["WYSIWYG", "Vehicle Physics", "Test Track", "Interactive Parts", "Liveries", "Lights & Sounds", "Cab Editing", "Multiplatform"]
 description = "The Rails Reloaded Vehicle Editor opens a vehicle's folder, edits its physics component by component, drives it on a test track and exports it to the simulator."
 screen = "vehicle-editor"
 caption = "Physics components, viewport and inspector"
-[[features]]
+[[highlights]]
   title = "WYSIWYG"
-  text = "The vehicle is edited in its own view, drawn as the simulator draws it."
-[[features]]
+  text = "Every editor of the platform is WYSIWYG. The vehicle is edited in its own view, drawn as the simulator draws it."
+  home = true
+[[highlights]]
   title = "Vehicle physics by components"
   text = "The physics definition is shown as components, each with its own parameters, not as one long file."
-[[features]]
+[[highlights]]
   title = "Test track"
   text = "Every change can be driven at once on a test track, without starting the simulator."
-[[features]]
+[[highlights]]
   title = "Interactive parts"
   text = "Doors, steps, mirrors and cab controls are parts that turn or shift, each linked to what it operates, and work on a click as in the simulator."
-[[features]]
+[[highlights]]
   title = "Lights, emitters and sounds"
   text = "The vehicle's lights, emitters and sounds are edited on the elements of its model."
-[[features]]
+[[highlights]]
   title = "Liveries and cab"
   text = "A vehicle's liveries and its cab are edited with the vehicle and saved in its folder."
-[[features]]
+[[highlights]]
   title = "Workspaces"
   text = "Vehicles are kept in workspaces, each with its own state, switched in the vehicles list."
-[[features]]
+[[highlights]]
   title = "Save, export, multiplatform"
   text = "The vehicle is saved back to its folder and exported to the simulator. The editor runs on 64-bit Linux and Windows."
 +++

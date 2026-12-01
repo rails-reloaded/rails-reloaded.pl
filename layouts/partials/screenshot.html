@@ -5,11 +5,6 @@
   {{- if and (not $src) (resources.Get $path) }}{{ $src = $path }}{{ end -}}
 {{- end -}}
 <figure class="screen{{ with .class }} {{ . }}{{ end }}">
-  <div class="screen__bar" aria-hidden="true">
-    <span class="screen__dots"><i></i><i></i><i></i></span>
-    <span class="screen__title">{{ .title }}</span>
-    {{ if not $src }}<span class="screen__tag">Mockup</span>{{ end }}
-  </div>
   {{- if $src }}
   {{- $image := resources.Get $src -}}
   {{- $full := $image | fingerprint -}}
@@ -20,7 +15,7 @@
   {{- else }}
   <div class="screen__body mock mock--{{ .name }}" role="img" aria-label="Screenshot mockup: {{ .caption }}">
     {{ partial (printf "mock/%s.html" .name) . }}
+    <span class="screen__tag" aria-hidden="true">Mockup</span>
   </div>
   {{- end }}
-  <figcaption class="screen__caption"><span>Screenshot</span> {{ .caption }}</figcaption>
 </figure>

@@ -6,20 +6,22 @@ layout = "product"
 weight = 1
 step = "Asset"
 tagline = "Turn a glTF model into a platform-ready railway asset."
-keywords = ["WYSIWYG", "glTF", "Materials", "Replaceable Textures", "Light Layers", "Spatial Metadata"]
 description = "The Rails Reloaded Asset Editor prepares glTF models for the platform with the materials, replaceable textures, light layers and spatial metadata described by the Open Specification."
 screen = "asset-editor"
 caption = "A glTF model and its platform metadata"
-[[features]]
+[[highlights]]
+  title = "WYSIWYG"
+  text = "The asset is edited in its own view, drawn as the simulator draws it."
+[[highlights]]
   title = "glTF models"
   text = "The editor works on the glTF models that enter the workflow from Blender or another compatible 3D tool."
-[[features]]
+[[highlights]]
   title = "Materials and textures"
   text = "Prepare the materials and replaceable textures described by the Open Specification."
-[[features]]
+[[highlights]]
   title = "Light layers"
   text = "Set up independent light layers carried by the model."
-[[features]]
+[[highlights]]
   title = "Spatial metadata"
   text = "Add the semantic and spatial metadata the editors and simulator read from the asset."
 +++
