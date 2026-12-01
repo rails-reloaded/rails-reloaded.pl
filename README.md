@@ -36,7 +36,7 @@ the file exists, and a mockup from `layouts/partials/mock/<name>.html` otherwise
 
 | File | Where |
 |---|---|
-| `simulator` | home hero, Simulator page |
+| `simulators` | home hero, Simulators page |
 | `vehicle-editor` | Vehicle Editor page |
 | `scenery-editor` | Scenery Editor page |
 | `open-specification` | Open Specification page |
@@ -44,6 +44,11 @@ the file exists, and a mockup from `layouts/partials/mock/<name>.html` otherwise
 
 Drop a file in with that name and rebuild; no template changes. Set `social_image` in `hugo.toml`
 (e.g. `img/screens/simulator.jpg`) to give shared links a preview image.
+
+## Simulators
+
+`content/simulators.md` lists the simulators built on the platform (`[[simulators]]`: name, slug,
+status, platforms, links, text). A simulator's icon is `assets/img/simulators/<slug>.{svg,png,jpg,webp}`.
 
 Third-party material is listed in `THIRD_PARTY_NOTICES.md`.
 

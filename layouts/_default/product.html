@@ -19,8 +19,10 @@
 
 <section class="section">
   <div class="container">
+    {{ with .Params.simulators }}{{ partial "simulator-list.html" . }}{{ end }}
+    {{ with .Params.features }}
     <div class="feature-grid">
-      {{ range $i, $f := .Params.features }}
+      {{ range $i, $f := . }}
       <article class="feature">
         <span class="label">{{ printf "%02d" (add $i 1) }}</span>
         <h2>{{ $f.title }}</h2>
@@ -28,6 +30,7 @@
       </article>
       {{ end }}
     </div>
+    {{ end }}
     <div class="prose">{{ .Content }}</div>
   </div>
 </section>

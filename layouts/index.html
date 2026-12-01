@@ -5,7 +5,7 @@
 {{ $heroBg := $heroSource.Process "webp q82" | fingerprint }}
 {{ $platformSource := resources.Get "img/screens/platform-world.png" }}
 {{ $platformBg := $platformSource.Process "webp q82" | fingerprint }}
-{{ $sim := site.GetPage "/simulator" }}
+{{ $sim := site.GetPage "/simulators" }}
 {{ $veh := site.GetPage "/vehicle-editor" }}
 {{ $sce := site.GetPage "/scenery-editor" }}
 {{ $spec := site.GetPage "/open-specification" }}
@@ -30,7 +30,7 @@
     <div class="hero__visual">
       <span class="hero__orbit hero__orbit--vehicle">Vehicle ready</span>
       <span class="hero__orbit hero__orbit--world">World streaming</span>
-      {{ partial "screenshot.html" (dict "name" "simulator" "title" $sim.Title "caption" $sim.Params.caption "loading" "eager" "class" "hero__screen") }}
+      {{ partial "screenshot.html" (dict "name" $sim.Params.screen "title" (index $sim.Params.simulators 0).name "caption" $sim.Params.caption "loading" "eager" "class" "hero__screen") }}
     </div>
   </div>
 </section>
@@ -51,7 +51,7 @@
       <p class="label">Creation stack</p>
       <ul class="stack__list">
         <li class="stack__item"><strong>Blender</strong><span>Modelling and glTF export</span></li>
-        <li class="stack__item"><strong>Godot Engine</strong><span>The simulator, the editors and the core</span></li>
+        <li class="stack__item"><strong>Godot Engine</strong><span>The simulators, the editors and the core</span></li>
       </ul>
     </div>
   </div>

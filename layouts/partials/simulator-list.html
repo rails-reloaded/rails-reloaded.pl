@@ -1,0 +1,25 @@
+{{- /* The simulators of a page's front matter (`simulators`), each with its icon from assets/img/simulators/<slug>.<ext>. */ -}}
+<div class="sim-list">
+  {{ range $sim := . }}
+  {{ $icon := false }}
+  {{ range slice "svg" "png" "jpg" "webp" }}{{ if not $icon }}{{ $icon = resources.Get (printf "img/simulators/%s.%s" $sim.slug .) }}{{ end }}{{ end }}
+  <article class="sim-card">
+    <header class="sim-card__head">
+      {{ with $icon }}{{ $f := . | fingerprint }}<img class="sim-card__icon" src="{{ $f.RelPermalink }}" width="64" height="64" alt="">{{ end }}
+      <div>
+        <h2>{{ .name }}</h2>
+        <p class="sim-card__meta">
+          {{ if .open }}<span class="pill">Open source</span>{{ end }}
+          {{ with .status }}<span class="label">{{ . }}</span>{{ end }}
+          {{ with .platforms }}<span class="label">{{ delimit . " · " }}</span>{{ end }}
+        </p>
+      </div>
+    </header>
+    <div class="sim-card__text">{{ .text | markdownify }}</div>
+    <div class="sim-card__actions">
+      {{ with .download }}<a class="button" href="{{ . }}" target="_blank" rel="noopener noreferrer">Download <span aria-hidden="true">↗</span></a>{{ end }}
+      {{ with .website }}<a class="button button--ghost" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ replaceRE "^https?://([^/]+)/?.*$" "$1" . }} <span aria-hidden="true">↗</span></a>{{ end }}
+    </div>
+  </article>
+  {{ end }}
+</div>
