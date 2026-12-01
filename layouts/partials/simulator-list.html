@@ -17,6 +17,11 @@
       </div>
     </header>
     <div class="sim-card__text">{{ .text | markdownify }}</div>
+    {{ with .highlights }}
+    <ul class="sim-card__highlights">
+      {{ range . }}<li><strong>{{ .title }}</strong> {{ .text }}</li>{{ end }}
+    </ul>
+    {{ end }}
     <div class="sim-card__actions">
       {{ with .download }}<a class="button" href="{{ . }}" target="_blank" rel="noopener noreferrer">Download <span aria-hidden="true">↗</span></a>{{ end }}
       {{ with .website }}<a class="button button--ghost" href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ replaceRE "^https?://([^/]+)/?.*$" "$1" . }} <span aria-hidden="true">↗</span></a>{{ end }}

@@ -44,6 +44,21 @@ description = "Simulators built on the Rails Reloaded platform. The first is MaS
 Reloaded core. It is a fork of [MaSzyna](https://eu07.pl/), the Polish railway vehicle simulator: \
 it keeps MaSzyna's proven vehicle physics and brings modern rendering and open tools. It runs on \
 the data of the base MaSzyna."""
+  [[simulators.highlights]]
+    title = "Modern UI"
+    text = "New menus, settings and HUD, usable with a mouse, a keyboard or a gamepad."
+  [[simulators.highlights]]
+    title = "DLC and mods"
+    text = "Vehicles, sceneries and other content come as DLC packs and mods added to the game."
+  [[simulators.highlights]]
+    title = "Multi-monitor"
+    text = "The game plays on the screen of your choice and fills whichever screen it is moved to."
+  [[simulators.highlights]]
+    title = "PBR"
+    text = "Physically based materials: vehicles and sceneries react to light as real surfaces do."
+  [[simulators.highlights]]
+    title = "Weather system"
+    text = "Changing weather conditions with rain, storms and thunder, heard and seen from the cab."
 +++
 
 A simulator is where every part of the workflow meets. Vehicles from the Vehicle Editor run on
