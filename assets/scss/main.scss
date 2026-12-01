@@ -601,6 +601,16 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
   h2 { margin: 18px 0 24px; font-size: clamp(2.4rem, 5vw, 4.5rem); }
   p:not(.label) { color: $muted; font-size: 1.05rem; max-width: 36em; }
 }
+.engine-figure {
+  min-width: 0;
+  margin: 0;
+}
+.engine__credit {
+  margin-top: 10px;
+  color: $muted;
+  font-size: .75rem;
+  a { text-decoration: underline; &:hover { color: $accent; } }
+}
 .engine {
   position: relative;
   display: flex;

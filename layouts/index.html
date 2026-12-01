@@ -90,10 +90,13 @@
         <a class="button button--ghost" href="{{ site.Params.spec_repo }}" target="_blank" rel="noopener noreferrer">Specification on GitHub</a>
       </div>
     </div>
-    <a class="engine" href="https://godotengine.org/" target="_blank" rel="noopener noreferrer" aria-label="Built on Godot Engine — opens godotengine.org">
-      <span class="label">Built on</span>
-      <img src="{{ $godotLogo.RelPermalink }}" alt="Godot Engine">
-    </a>
+    <figure class="engine-figure">
+      <a class="engine" href="https://godotengine.org/" target="_blank" rel="noopener noreferrer" aria-label="Built on Godot Engine — opens godotengine.org">
+        <span class="label">Built on</span>
+        <img src="{{ $godotLogo.RelPermalink }}" alt="Godot Engine">
+      </a>
+      <figcaption class="engine__credit">Godot Engine logo © Andrea Calabró, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></figcaption>
+    </figure>
   </div>
 </section>
 {{ end }}
