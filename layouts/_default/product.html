@@ -2,7 +2,10 @@
 {{ $products := partial "products.html" . }}
 {{ $index := -1 }}
 {{ range $i, $p := $products }}{{ if eq $p.RelPermalink $.RelPermalink }}{{ $index = $i }}{{ end }}{{ end }}
-<section class="page-hero grid-bg{{ if not .Params.screen }} page-hero--text{{ end }}">
+<section class="workflow-nav-section">
+  <div class="container">{{ partial "workflow-map.html" . }}</div>
+</section>
+<section id="title" class="page-hero grid-bg{{ if not .Params.screen }} page-hero--text{{ end }}">
   <div class="container page-hero__inner">
     <div class="page-hero__copy">
       <p class="label label--accent">{{ .Params.step }}{{ if eq .Params.kind "Open" }} <span class="pill">Open source</span>{{ end }}</p>
@@ -31,10 +34,6 @@
     {{ end }}
     <div class="prose">{{ .Content }}</div>
   </div>
-</section>
-
-<section class="workflow-nav-section">
-  <div class="container">{{ partial "workflow-map.html" . }}</div>
 </section>
 
 <nav class="container pager" aria-label="Platform pages">
