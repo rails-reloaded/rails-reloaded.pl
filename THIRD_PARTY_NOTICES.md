@@ -8,4 +8,4 @@ The wordmark colours are changed for a dark background. The original asset and l
 
 ## Fonts
 
-IBM Plex Sans and IBM Plex Mono are loaded from Google Fonts and are licensed under the [SIL Open Font License 1.1](https://openfontlicense.org/).
+Anta (the Rails Reloaded wordmark and favicon), IBM Plex Sans and IBM Plex Mono are loaded from Google Fonts and are licensed under the [SIL Open Font License 1.1](https://openfontlicense.org/). The favicon is the outline of Anta's "R".

@@ -10,6 +10,7 @@ $accent: #3ec6ff;
 $accent-soft: rgba(62, 198, 255, .12);
 $accent-hover: #74d6ff;
 $font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+$font-brand: "Anta", "IBM Plex Sans", sans-serif;
 $font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 $container: 1200px;
 $header-h: 68px;
@@ -164,7 +165,13 @@ h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -.02em; line-height: 1
   align-items: center;
   gap: 14px;
 }
-.brand__logo { width: 92px; height: auto; }
+.brand__wordmark {
+  color: #fff;
+  font-family: $font-brand;
+  font-size: 1.45rem;
+  line-height: 1;
+  white-space: nowrap;
+}
 .brand__tag {
   padding-left: 14px;
   color: $muted;
@@ -236,9 +243,10 @@ h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -.02em; line-height: 1
 }
 .hero__title {
   margin: 18px 0 22px;
+  font-family: $font-brand;
   font-size: clamp(3rem, 6vw, 4.75rem);
-  font-weight: 700;
-  letter-spacing: -.035em;
+  font-weight: 400;
+  letter-spacing: 0;
 }
 .hero__actions {
   display: flex;
