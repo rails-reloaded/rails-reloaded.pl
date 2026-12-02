@@ -328,22 +328,11 @@ h1, h2, h3 { margin: 0; font-weight: 600; letter-spacing: -.035em; line-height: 
 
 .section-head {
   max-width: 720px;
-  margin-bottom: 72px;
-  h2 {
-    margin-top: 14px;
-    font-size: clamp(2.4rem, 5vw, 4.5rem);
-  }
-}
-.section-head--split {
-  max-width: none;
-  display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(280px, 2fr);
-  align-items: end;
-  gap: 64px;
-  .section-head__intro { margin: 0 0 8px; max-width: 34em; }
+  margin-bottom: 40px;
 }
 .section-head__intro {
-  margin-top: 18px;
+  margin: 18px 0 0;
+  max-width: 34em;
   color: $muted;
   font-size: 1.08rem;
 }
@@ -580,7 +569,7 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
   grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   align-items: center;
   gap: 80px;
-  h2 { margin: 18px 0 24px; font-size: clamp(2.4rem, 5vw, 4.5rem); }
+  .eyebrow { margin-bottom: 20px; }
   p:not(.label) { color: $muted; font-size: 1.05rem; max-width: 36em; }
 }
 .engine-figure {
@@ -1112,7 +1101,6 @@ a.workflow-card:hover { transform: translateY(-4px); background: linear-gradient
   .page-hero__inner,
   .open { grid-template-columns: 1fr; gap: 48px; }
 
-  .section-head--split { grid-template-columns: 1fr; gap: 24px; }
   .workflow-map { width: 100%; min-height: 0; margin-inline: 0; padding-top: 70px; padding-bottom: 70px; overflow: hidden; }
   .workflow-map__rail { display: none; }
   .workflow-endpoint { top: auto; right: auto; left: 50%; transform: translateX(-50%); }
