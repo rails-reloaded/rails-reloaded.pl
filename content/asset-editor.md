@@ -6,6 +6,7 @@ layout = "product"
 weight = 1
 step = "Asset"
 tagline = "Turn a glTF model into a platform-ready railway asset."
+lead = "Turn a glTF model into a platform-ready railway asset. Buildings, lamps, chimneys, gates and signals get their skins, lights, sounds, weathering, particle emitters and interactive parts, and are shown as the game draws them, in the time and weather you set."
 description = "The Rails Reloaded Asset Editor turns glTF models into scenery assets of the datapack profile, with their skins, lights, sounds, weathering, emitters and metadata, shown as the game draws them."
 screen = "asset-editor"
 caption = "An asset with its emitters, in the time of day and season it is simulated in"

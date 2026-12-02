@@ -6,6 +6,7 @@ layout = "product"
 weight = 2
 step = "Vehicle"
 tagline = "Build a vehicle, then drive it on a test track."
+lead = "Build a vehicle, then drive it on a test track. Its physics is assembled component by component; its lights, emitters, sounds, liveries, cab and interactive parts are set in the same window, and the vehicle runs on the simulator's own core while you edit it."
 description = "The Rails Reloaded Vehicle Editor opens a vehicle's folder, edits its physics component by component, drives it on a test track and exports it to the simulator."
 screen = "vehicle-editor"
 caption = "Physics components, viewport and inspector"

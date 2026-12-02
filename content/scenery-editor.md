@@ -6,6 +6,7 @@ layout = "product"
 weight = 3
 step = "World"
 tagline = "Whole railway regions, built from open geodata."
+lead = "Whole railway regions, built from open geodata. Tracks, roads, signals, catenary, bridges and tunnels are laid on real terrain from OpenStreetMap, and the world is written as 1 km sectors the simulator streams as you drive."
 description = "The Rails Reloaded Scenery Editor builds worlds from OpenStreetMap and open geodata: tracks, roads, signals, catenary, bridges and tunnels on real terrain, written as 1 km sectors."
 screen = "scenery-editor"
 caption = "Sectors, tracks and layers of a world"

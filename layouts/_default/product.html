@@ -10,7 +10,7 @@
     <div class="page-hero__copy">
       <p class="label label--accent">{{ .Params.step }}{{ if eq .Params.kind "Open" }} <span class="pill">Open source</span>{{ end }}</p>
       <h1>{{ .Title }}</h1>
-      <p class="lead">{{ .Params.tagline }}</p>
+      <p class="lead">{{ .Params.lead | default .Params.tagline }}</p>
       {{ with .Params.repo }}<p><a class="button" href="{{ index site.Params . }}" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a></p>{{ end }}
     </div>
     {{ with .Params.screen }}{{ partial "screenshot.html" (dict "name" . "caption" $.Params.caption "loading" "eager") }}{{ end }}
